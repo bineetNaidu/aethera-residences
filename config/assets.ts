@@ -7,7 +7,7 @@ export interface BackdropAsset {
   
   export const HERO_BACKDROP_ASSET: BackdropAsset = {
     id: 'hero-cinematic-01',
-    videoUrl: '/assets/hero-vid.jpg',
+    videoUrl: '/assets/hero-vid.mp4',
     fallbackImage: '/assets/hero-bg.jpg',
   };
   
