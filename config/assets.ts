@@ -7,8 +7,8 @@ export interface BackdropAsset {
   
   export const HERO_BACKDROP_ASSET: BackdropAsset = {
     id: 'hero-cinematic-01',
-    videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4',
-    fallbackImage: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1920',
+    videoUrl: '/assets/hero-vid.jpg',
+    fallbackImage: '/assets/hero-bg.jpg',
   };
   
   export const NAVIGATION_LINKS = [
