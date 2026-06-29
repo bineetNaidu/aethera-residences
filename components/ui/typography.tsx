@@ -22,7 +22,7 @@ interface TypographyProps {
 
 const variantStyles: Record<TypographyVariant, string> = {
     display: 'font-display text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-extrabold tracking-tighter uppercase leading-[0.85]',
-    h1: 'font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight uppercase leading-none',
+    h1: 'font-display text-3xl sm:text-5xl md:text-5xl lg:text-6xl font-bold tracking-tight uppercase leading-[0.95]',
     h2: 'font-display text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight uppercase leading-tight',
     h3: 'font-sans text-lg sm:text-2xl md:text-3xl font-semibold tracking-wide uppercase',
     'body-large': 'font-sans text-base sm:text-lg md:text-xl font-normal text-aethera-platinum/90 leading-relaxed',
@@ -45,8 +45,6 @@ const standardElementMap: Record<TypographyVariant, TypographyElement> = {
 export function Typography({ variant, as, children, className = '' }: TypographyProps) {
     const Component = as || standardElementMap[variant];
     const atomicStyles = variantStyles[variant];
-
-    // Pure modern template logic omitting external helper abstractions
     const computedClasses = `${atomicStyles} ${className}`.trim();
 
     return <Component className={computedClasses}>{children}</Component>;
