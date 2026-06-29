@@ -19,7 +19,7 @@ export function ArchitectsPhilosophy() {
                             “We do not build structures. We sculpt silence out of geological masses.”
                         </Typography>
                         <Typography variant="body-large" className="text-aethera-gray-400">
-                            Aethera was conceptualized by the vanguard studio KRONOS-MONOLITH as an exercise in architectural absolute reduction. By stripping out decorative clutter, the interface uncovers the raw, unyielding relationship between light, shadow, and heavy structural form.
+                            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Minus unde, similique accusamus sequi eum, praesentium harum vero maxime reiciendis minima sint fugiat tempore dolores voluptate ea inventore recusandae repellat odit.
                         </Typography>
                     </div>
                 </div>
