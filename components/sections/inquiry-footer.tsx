@@ -4,6 +4,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Typography } from '../ui/typography';
+import { Magnetic } from '../ui/magnetic';
 
 export function InquiryFooter() {
     const [formState, setFormState] = useState({ name: '', email: '', message: '' });
@@ -87,14 +88,16 @@ export function InquiryFooter() {
                                 // DATA ENCRYPTED DIRECT ROUTE
                             </Typography>
 
-                            <button
-                                type="submit"
-                                data-interactive="true"
-                                disabled={isSubmitted}
-                                className="w-full sm:w-auto px-10 py-4 border border-aethera-gold text-aethera-gold uppercase font-mono text-xs tracking-[0.2em] bg-transparent hover:bg-aethera-gold hover:text-aethera-black transition-all duration-500 focus:outline-none disabled:opacity-40 disabled:hover:bg-transparent disabled:hover:text-aethera-gold cursor-none text-center"
-                            >
-                                {isSubmitted ? 'TRANSMISSION COMPLETE' : 'SUBMIT RECOGNITION'}
-                            </button>
+                            <Magnetic range={100} strength={0.5}>
+                                <button
+                                    type="submit"
+                                    data-interactive="true"
+                                    disabled={isSubmitted}
+                                    className="w-full sm:w-auto px-10 py-4 border border-aethera-gold text-aethera-gold uppercase font-mono text-xs tracking-[0.2em] bg-transparent hover:bg-aethera-gold hover:text-aethera-black transition-all duration-500 focus:outline-none disabled:opacity-40 disabled:hover:bg-transparent disabled:hover:text-aethera-gold cursor-none text-center"
+                                >
+                                    {isSubmitted ? 'TRANSMISSION COMPLETE' : 'SUBMIT RECOGNITION'}
+                                </button>
+                            </Magnetic>
                         </div>
                     </form>
                 </div>
@@ -124,12 +127,16 @@ export function InquiryFooter() {
                     </Typography>
 
                     <div className="flex gap-8">
-                        <a href="#" data-interactive="true" className="font-mono text-[10px] text-aethera-gray-400/40 hover:text-aethera-gold transition-colors duration-300 uppercase">
-                            TERMS OF SCARCITY
-                        </a>
-                        <a href="#" data-interactive="true" className="font-mono text-[10px] text-aethera-gray-400/40 hover:text-aethera-gold transition-colors duration-300 uppercase">
-                            ARCHITECTURAL POLICY
-                        </a>
+                        <Magnetic range={30} strength={0.25}>
+                            <a href="#" data-interactive="true" className="font-mono text-[10px] text-aethera-gray-400/40 hover:text-aethera-gold transition-colors duration-300 uppercase">
+                                TERMS OF SCARCITY
+                            </a>
+                        </Magnetic>
+                        <Magnetic range={30} strength={0.25}>
+                            <a href="#" data-interactive="true" className="font-mono text-[10px] text-aethera-gray-400/40 hover:text-aethera-gold transition-colors duration-300 uppercase">
+                                ARCHITECTURAL POLICY
+                            </a>
+                        </Magnetic>
                     </div>
                 </div>
             </footer>
