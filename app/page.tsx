@@ -9,6 +9,7 @@ import { BackdropEngine } from '../components/ui/backdrop-engine';
 import { Typography } from '../components/ui/typography';
 import { HeroPortal } from '@/components/sections/hero-portal';
 import { SpecGrid } from '@/components/sections/spec-grid';
+import { ConceptGallery } from '@/components/sections/concept-gallery';
 
 export default function Home() {
   const [loadingComplete, setLoadingComplete] = useState(false);
@@ -26,6 +27,7 @@ export default function Home() {
         {/* Structural Viewport Page Stack */}
         <HeroPortal />
         <SpecGrid />
+        <ConceptGallery />
       </div>
     </>
   );
