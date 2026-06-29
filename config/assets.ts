@@ -13,12 +13,10 @@ export const HERO_BACKDROP_ASSET: BackdropAsset = {
 
 export const NAVIGATION_LINKS = [
   { label: 'The Concept', href: '#concept' },
-  { label: 'Residences', href: '#residences' },
+  { label: 'Exhibition', href: '#gallery' },
   { label: 'Architects', href: '#architects' },
-  { label: 'Immersive Portal', href: '#portal' },
   { label: 'Inquire', href: '#inquire' },
 ];
-
 
 export interface PanoramicVolume {
   id: string;

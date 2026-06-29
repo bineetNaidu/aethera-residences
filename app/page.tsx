@@ -10,6 +10,7 @@ import { Typography } from '../components/ui/typography';
 import { HeroPortal } from '@/components/sections/hero-portal';
 import { SpecGrid } from '@/components/sections/spec-grid';
 import { ConceptGallery } from '@/components/sections/concept-gallery';
+import { ArchitectsPhilosophy } from '@/components/sections/architects-philosophy';
 
 export default function Home() {
   const [loadingComplete, setLoadingComplete] = useState(false);
@@ -28,6 +29,7 @@ export default function Home() {
         <HeroPortal />
         <SpecGrid />
         <ConceptGallery />
+        <ArchitectsPhilosophy />
       </div>
     </>
   );
